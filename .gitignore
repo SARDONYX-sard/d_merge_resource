@@ -1,0 +1,2 @@
+# Files of the game: never commit them. `cargo xtask gen templates` (d-merge) takes them from your own game.
+*.hkx

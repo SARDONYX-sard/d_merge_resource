@@ -5,7 +5,10 @@ This directory contains data assets used for development, testing, or runtime to
 ## Structure
 
 - `templates/`
-  Contains binary templates (in MessagePack format) generated from original `.hkx` files.
+  What the patches are applied to. The animation data (`.bin`) comes with d-merge, and the behaviors (`.hkx`) are
+  taken once from the `.bsa` files of your own Skyrim.
+
+  The other `.bin` files (in MessagePack format) are those of older versions of d-merge. The current one does not read them.
   These templates were originally derived from the [SOBA](https://github.com/ShikyoKira/SOBA), [Pandora v4.0.4-beta](https://github.com/Monitor221hz/Pandora-Behaviour-Engine-Plus) projects.
   Please refer to `../deps/soba/` for licensing and original source information.
 

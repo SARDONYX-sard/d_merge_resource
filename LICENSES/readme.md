@@ -4,14 +4,6 @@ This directory contains data assets used for development, testing, or runtime to
 
 ## Structure
 
-- `templates/`
-  What the patches are applied to. The animation data (`.bin`) comes with d-merge, and the behaviors (`.hkx`) are
-  taken once from the `.bsa` files of your own Skyrim.
-
-  The other `.bin` files (in MessagePack format) are those of older versions of d-merge. The current one does not read them.
-  These templates were originally derived from the [SOBA](https://github.com/ShikyoKira/SOBA), [Pandora v4.0.4-beta](https://github.com/Monitor221hz/Pandora-Behaviour-Engine-Plus) projects.
-  Please refer to `../deps/soba/` for licensing and original source information.
-
 - `deps/`
   Contains third-party or reference data used during development.
   For example:
@@ -22,5 +14,5 @@ This directory contains data assets used for development, testing, or runtime to
 
 ## Licensing
 
-- [SOBA](./deps/soba/LICENSE)
+- [SOBA](./soba/LICENSE)
 - [Pandora v4 GPL3.0](https://github.com/SARDONYX-sard/d_merge_resource/blob/main/LICENSE)
